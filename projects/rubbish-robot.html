@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Autonomous Rubbish Robot</title>
+  <link rel="stylesheet" href="/App.css" />
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.6;
+      color: #333;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    p {
+      margin-bottom: 1rem;
+    }
+    img.preview {
+        display: block;
+        margin: 1.5rem auto;
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+    .video-container {
+      margin-top: 2rem;
+      text-align: center;
+    }
+    video {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <a href="/" style="text-decoration:none;color:#007acc;">← Back to Home</a>
+  <h1>Autonomous Rubbish Robot</h1>
+    <img
+      class="preview"
+      src="images/rubbish2.jpg"
+      alt="Robot collecting rubbish"
+    />
+
+  <h2>Overview</h2>
+  <p>
+    The core functionalities of our robot, including basic motor control, robotic arm operation, buzzer control, and PID control, are orchestrated by the Arduino Mega board.
+    Complementing this, the NVIDIA Jetson Nano handles higher-level logic tasks.
+  </p>
+  <p>
+    The robot's application focuses on two primary aspects: rubbish collection and classification, and sound broadcast and measurement features.
+  </p>
+
+  <h2>Rubbish Collection &amp; Classification</h2>
+  <p>
+    This component employs YOLOv5 for real-time motion detection and classification to identify and collect waste items.
+    A servo-controlled robotic arm, commanded via precise PWM signals from the Arduino Mega, picks up detected objects and deposits them into the appropriate bin.
+    The integration between the Jetson Nano’s vision model and the low-level microcontroller ensures both speed and accuracy in sorting.
+  </p>
+
+  <h2>Sound Broadcast &amp; Measurement</h2>
+  <p>
+    Equipped with an Arduino-driven buzzer, the robot can broadcast pre-recorded audio alerts (e.g., “Collection Complete”).
+    It also measures ambient noise levels using a microphone module connected to the Arduino, displaying real-time decibel readings on an OLED screen.
+    These metrics are sent back to the Jetson Nano for logging and visualization in a companion web interface.
+  </p>
+
+  <div class="video-container">
+    <h2>Demo Video</h2>
+    <video controls poster="images/Rubbish1.jpg">
+      <source src="videos/Peer_B34.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</body>
+</html>

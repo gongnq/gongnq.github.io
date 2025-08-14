@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Course Recommendation System</title>
+  <link rel="stylesheet" href="/App.css" />
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.6;
+      color: #333;
+    }
+    a.back {
+      text-decoration: none;
+      color: #007acc;
+      display: inline-block;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    p {
+      margin-bottom: 1rem;
+    }
+    img.preview {
+      display: block;
+      margin: 1.5rem auto;
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    .video-container {
+      margin-top: 2rem;
+      text-align: center;
+    }
+    video {
+      display: block;
+      margin: 0 auto;
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <a href="/" class="back">← Back to Home</a>
+  <h1>Course Recommendation System</h1>
+
+  <h2>Overview</h2>
+  <p>
+    This web-based Course Recommendation System combines facial recognition and natural language processing to offer personalized course suggestions.  
+    Users simply face the camera, and our OpenCV-powered face recognition module identifies them with 98% accuracy.
+  </p>
+  <p>
+    Once recognized, the system leverages a Django backend and Transformers-based language models to analyze student profiles and feedback, generating tailored course and homework reminders.
+  </p>
+
+  <h2>Key Features</h2>
+  <ul>
+    <li><strong>Face Recognition Login:</strong> Secure user identification using OpenCV and a trained recognition model.</li>
+    <li><strong>NLP-Driven Suggestions:</strong> Automatic analysis of past performance and preferences to recommend relevant classes.</li>
+    <li><strong>Automated Reminders:</strong> Email and dashboard notifications for upcoming assignments and deadlines.</li>
+    <li><strong>Responsive Design:</strong> Built with Django and HTML/CSS for seamless experience on desktop and mobile.</li>
+  </ul>
+
+  <!-- Optional preview image -->
+
+  <div class="video-container">
+    <h2>Demo Video</h2>
+    <video controls poster="images/CourseR.jpg">
+      <source src="videos/CourseR.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</body>
+</html>
